@@ -1,1 +1,0 @@
-1.12.3: seasonal themes, personalization screen, backup as a ZIP file, English interface, fixes for the home screen and bypass.
