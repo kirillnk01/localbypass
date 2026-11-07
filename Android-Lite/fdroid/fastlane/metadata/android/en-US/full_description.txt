@@ -1,0 +1,8 @@
+LocalBypass helps reach blocked websites and Telegram without root and without its own servers.
+
+- Aether: a local bypass that starts ByeDPI on your phone and routes traffic through it. Ten ready configurations, automatic picking of a working one, and a check of YouTube, Instagram and Discord.
+- Vanta: a local Telegram proxy, no VPN needed.
+- Customization: themes, colors, wallpaper and stickers on the home screen.
+- Backup: one file with settings, wallpaper and stickers.
+
+All traffic stays on your phone. There are no LocalBypass servers.
