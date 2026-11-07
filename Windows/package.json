@@ -1,0 +1,76 @@
+{
+  "name": "localbypass-desktop",
+  "version": "1.12.3",
+  "description": "LocalBypass для Windows: обход блокировок и прокси для Telegram",
+  "main": "src/main.js",
+  "license": "GPL-3.0-only",
+  "author": "LocalBypass",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test \"test/*.test.js\"",
+    "check": "node --check src/main.js && node --check src/preload.js && node --check src/renderer/app.js && node --check src/core/presets.js && node --check src/core/validate.js && node --check src/core/version.js && node --check src/core/releases.js && node --check src/core/stats.js && node --check src/core/link.js",
+    "build:win": "node scripts/clean.js && electron-builder --win nsis",
+    "build:linux": "node scripts/clean.js && electron-builder --linux AppImage"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.localbypass.desktop",
+    "productName": "LocalBypass",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "resources/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/python-manifest.json",
+        "to": "python-manifest.json"
+      },
+      {
+        "from": "bin",
+        "to": "bin",
+        "filter": [
+          "**/*",
+          "!README.md"
+        ]
+      },
+      {
+        "from": "resources/tg-ws-proxy",
+        "to": "tg-ws-proxy",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "resources/icon.ico",
+      "executableName": "LocalBypass"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Network",
+      "icon": "resources/icon.png",
+      "executableName": "LocalBypass",
+      "artifactName": "LocalBypass-Linux.AppImage"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "LocalBypass-Windows-Setup.exe"
+    }
+  }
+}
