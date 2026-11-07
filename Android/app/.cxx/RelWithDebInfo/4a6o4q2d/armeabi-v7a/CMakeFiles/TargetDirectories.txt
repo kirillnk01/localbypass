@@ -1,3 +1,0 @@
-C:/lb/app/.cxx/RelWithDebInfo/4a6o4q2d/armeabi-v7a/CMakeFiles/byedpi.dir
-C:/lb/app/.cxx/RelWithDebInfo/4a6o4q2d/armeabi-v7a/CMakeFiles/edit_cache.dir
-C:/lb/app/.cxx/RelWithDebInfo/4a6o4q2d/armeabi-v7a/CMakeFiles/rebuild_cache.dir

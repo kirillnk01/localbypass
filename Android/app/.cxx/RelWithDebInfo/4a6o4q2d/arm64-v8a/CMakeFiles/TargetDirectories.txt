@@ -1,3 +1,0 @@
-C:/lb/app/.cxx/RelWithDebInfo/4a6o4q2d/arm64-v8a/CMakeFiles/byedpi.dir
-C:/lb/app/.cxx/RelWithDebInfo/4a6o4q2d/arm64-v8a/CMakeFiles/edit_cache.dir
-C:/lb/app/.cxx/RelWithDebInfo/4a6o4q2d/arm64-v8a/CMakeFiles/rebuild_cache.dir
