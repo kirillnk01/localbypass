@@ -46,6 +46,7 @@ async function fetchVerified(url, file, sha, fetchImpl) {
   }
   const buf = await download(url, fetchImpl);
   B.verifyHash(buf, sha);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, buf);
   return buf;
 }
@@ -57,8 +58,10 @@ async function installWindows({ dir, manifest, tgwsDir, log, progress, fetchImpl
     throw new Error('Не указан sha256 архива Python в resources/python-manifest.json. Возьмите его на странице релиза python.org и вставьте в поле sha256.');
   }
   const dl = path.join(dir, 'download');
+  fs.mkdirSync(dl, { recursive: true });
+
   progress('Загрузка Python…');
-  const pyZip = path.join(dl, `python-3.12.7-embed-amd64.zip`);
+  const pyZip = path.join(dl, `python-${manifest.python.version}-embed-amd64.zip`);
   const pyBuf = await fetchVerified(manifest.python.url, pyZip, manifest.python.sha256, fetchImpl);
   log.info('Python', `архив проверен (sha256 совпал), ${Math.round(pyBuf.length / 1048576)} МБ`);
 
