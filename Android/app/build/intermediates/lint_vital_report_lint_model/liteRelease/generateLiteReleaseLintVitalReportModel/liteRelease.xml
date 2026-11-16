@@ -1,0 +1,31 @@
+<variant
+    name="liteRelease"
+    package="com.localbypass.app"
+    minSdkVersion="21"
+    targetSdkVersion="34"
+    mergedManifest="build\intermediates\merged_manifest\liteRelease\processLiteReleaseMainManifest\AndroidManifest.xml"
+    manifestMergeReport="build\outputs\logs\manifest-merger-lite-release-report.txt"
+    proguardFiles="build\intermediates\default_proguard_files\global\proguard-android.txt-8.7.2"
+    partialResultsDir="build\intermediates\lint_vital_partial_results\liteRelease\lintVitalAnalyzeLiteRelease\out">
+  <buildFeatures
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml"
+        javaDirectories="src\main\java;src\lite\java;src\release\java;src\liteRelease\java;src\main\kotlin;src\lite\kotlin;src\release\kotlin;src\liteRelease\kotlin"
+        resDirectories="src\main\res;src\lite\res;src\release\res;src\liteRelease\res"
+        assetsDirectories="src\main\assets;src\lite\assets;src\release\assets;src\liteRelease\assets"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="build\intermediates\javac\liteRelease\compileLiteReleaseJavaWithJavac\classes;build\tmp\kotlin-classes\liteRelease;build\kotlinToolingMetadata;build\intermediates\compile_and_runtime_not_namespaced_r_class_jar\liteRelease\processLiteReleaseResources\R.jar"
+      type="MAIN"
+      applicationId="com.localbypass.app.lite"
+      generatedSourceFolders="build\generated\ap_generated_sources\liteRelease\out;build\generated\source\buildConfig\lite\release"
+      generatedResourceFolders="build\generated\res\resValues\lite\release"
+      desugaredMethodsFiles="C:\Users\kirillnk\.gradle\caches\8.9\transforms\d6b55801b983e6104de5b35f1d31cffb\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

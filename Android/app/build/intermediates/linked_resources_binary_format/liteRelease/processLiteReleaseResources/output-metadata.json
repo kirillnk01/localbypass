@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "LINKED_RESOURCES_BINARY_FORMAT",
+    "kind": "Directory"
+  },
+  "applicationId": "com.localbypass.app.lite",
+  "variantName": "liteRelease",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 146,
+      "versionName": "1.14.6-lite",
+      "outputFile": "linked-resources-binary-format-liteRelease.ap_"
+    }
+  ],
+  "elementType": "File"
+}

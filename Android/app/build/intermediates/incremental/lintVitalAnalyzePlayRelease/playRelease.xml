@@ -1,0 +1,31 @@
+<variant
+    name="playRelease"
+    package="com.localbypass.app"
+    minSdkVersion="26"
+    targetSdkVersion="34"
+    mergedManifest="build\intermediates\merged_manifest\playRelease\processPlayReleaseMainManifest\AndroidManifest.xml"
+    proguardFiles="build\intermediates\default_proguard_files\global\proguard-android.txt-8.7.2"
+    partialResultsDir="build\intermediates\lint_vital_partial_results\playRelease\lintVitalAnalyzePlayRelease\out"
+    desugaredMethodsFiles="C:\Users\kirillnk\.gradle\caches\8.9\transforms\7b46bb684e093a2cd117a3fd7e9e3546\transformed\D8BackportedDesugaredMethods.txt">
+  <buildFeatures
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml"
+        javaDirectories="src\main\java;src\play\java;src\release\java;src\playRelease\java;src\main\kotlin;src\play\kotlin;src\release\kotlin;src\playRelease\kotlin"
+        resDirectories="src\main\res;src\play\res;src\release\res;src\playRelease\res"
+        assetsDirectories="src\main\assets;src\play\assets;src\release\assets;src\playRelease\assets"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="build\intermediates\javac\playRelease\compilePlayReleaseJavaWithJavac\classes;build\tmp\kotlin-classes\playRelease;build\kotlinToolingMetadata;build\intermediates\compile_and_runtime_not_namespaced_r_class_jar\playRelease\processPlayReleaseResources\R.jar"
+      type="MAIN"
+      applicationId="com.localbypass.app"
+      generatedSourceFolders="build\generated\ap_generated_sources\playRelease\out;build\generated\source\buildConfig\play\release"
+      generatedResourceFolders="build\generated\res\resValues\play\release"
+      desugaredMethodsFiles="C:\Users\kirillnk\.gradle\caches\8.9\transforms\7b46bb684e093a2cd117a3fd7e9e3546\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>
