@@ -1,0 +1,52 @@
+com.localbypass.app-core-1.13.1-0 C:\Users\kirillnk\.gradle\caches\8.9\transforms\02af13a7a09345a0b0210b95d515026a\transformed\core-1.13.1\res
+com.localbypass.app-foundation-release-1 C:\Users\kirillnk\.gradle\caches\8.9\transforms\195099bdaaf365471ecac80810e214b9\transformed\foundation-release\res
+com.localbypass.app-ui-geometry-release-2 C:\Users\kirillnk\.gradle\caches\8.9\transforms\2da949c8a6138fa8cd3ceccc2da20096\transformed\ui-geometry-release\res
+com.localbypass.app-material-icons-extended-release-3 C:\Users\kirillnk\.gradle\caches\8.9\transforms\344b395290c13384a37595e0481244f6\transformed\material-icons-extended-release\res
+com.localbypass.app-material3-release-4 C:\Users\kirillnk\.gradle\caches\8.9\transforms\364f003cb25325695054d378b896a99e\transformed\material3-release\res
+com.localbypass.app-savedstate-ktx-1.2.1-5 C:\Users\kirillnk\.gradle\caches\8.9\transforms\3cf67c1de0926b11b6eae85d18e4526a\transformed\savedstate-ktx-1.2.1\res
+com.localbypass.app-profileinstaller-1.3.1-6 C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\res
+com.localbypass.app-foundation-layout-release-7 C:\Users\kirillnk\.gradle\caches\8.9\transforms\48b998f3e8ba1635332da6bf532c1916\transformed\foundation-layout-release\res
+com.localbypass.app-ui-tooling-preview-release-8 C:\Users\kirillnk\.gradle\caches\8.9\transforms\4924d4feea1705599983e624bd1496b8\transformed\ui-tooling-preview-release\res
+com.localbypass.app-ui-text-release-9 C:\Users\kirillnk\.gradle\caches\8.9\transforms\4e2fac10c9baec338eaa3796639fffa9\transformed\ui-text-release\res
+com.localbypass.app-ui-release-10 C:\Users\kirillnk\.gradle\caches\8.9\transforms\59edf176c862573298a39412a282577a\transformed\ui-release\res
+com.localbypass.app-graphics-path-1.0.1-11 C:\Users\kirillnk\.gradle\caches\8.9\transforms\5d2e234e8b1e258fbf1a8e989f5b6a20\transformed\graphics-path-1.0.1\res
+com.localbypass.app-material-icons-core-release-12 C:\Users\kirillnk\.gradle\caches\8.9\transforms\5f178bd992a8f8ac086e4df20ffae67e\transformed\material-icons-core-release\res
+com.localbypass.app-lifecycle-runtime-release-13 C:\Users\kirillnk\.gradle\caches\8.9\transforms\785d1537074d71e801daf448a8ff8cde\transformed\lifecycle-runtime-release\res
+com.localbypass.app-jna-5.14.0-14 C:\Users\kirillnk\.gradle\caches\8.9\transforms\7f2de16f1c0dbd9cc91190de9f7cde18\transformed\jna-5.14.0\res
+com.localbypass.app-material-release-15 C:\Users\kirillnk\.gradle\caches\8.9\transforms\872274bc66d05d8d024f10798404d065\transformed\material-release\res
+com.localbypass.app-ui-util-release-16 C:\Users\kirillnk\.gradle\caches\8.9\transforms\87741d4efec05d13de5264fd77a9e633\transformed\ui-util-release\res
+com.localbypass.app-animation-release-17 C:\Users\kirillnk\.gradle\caches\8.9\transforms\8da6234fe16abaec503fa81573131760\transformed\animation-release\res
+com.localbypass.app-lifecycle-viewmodel-savedstate-2.8.3-18 C:\Users\kirillnk\.gradle\caches\8.9\transforms\8e47acf665481552c9e59e22d2af070e\transformed\lifecycle-viewmodel-savedstate-2.8.3\res
+com.localbypass.app-animation-core-release-19 C:\Users\kirillnk\.gradle\caches\8.9\transforms\90c932a07f0ce6c8360f9bf8175ae88c\transformed\animation-core-release\res
+com.localbypass.app-annotation-experimental-1.4.1-20 C:\Users\kirillnk\.gradle\caches\8.9\transforms\9cecc8e605342a63256138ffd544a9c8\transformed\annotation-experimental-1.4.1\res
+com.localbypass.app-lifecycle-viewmodel-ktx-2.8.3-21 C:\Users\kirillnk\.gradle\caches\8.9\transforms\a0881b203a1f9e3cc1f2200b14552200\transformed\lifecycle-viewmodel-ktx-2.8.3\res
+com.localbypass.app-ui-tooling-data-release-22 C:\Users\kirillnk\.gradle\caches\8.9\transforms\a21b9f09375232ce60f93fc231aad090\transformed\ui-tooling-data-release\res
+com.localbypass.app-runtime-saveable-release-23 C:\Users\kirillnk\.gradle\caches\8.9\transforms\b37f6adaab56c28dfc6a7d3f4a4aa3d8\transformed\runtime-saveable-release\res
+com.localbypass.app-core-runtime-2.2.0-24 C:\Users\kirillnk\.gradle\caches\8.9\transforms\b4bfa31b7d25a4a8dc764bf92fc03ca9\transformed\core-runtime-2.2.0\res
+com.localbypass.app-activity-1.9.2-25 C:\Users\kirillnk\.gradle\caches\8.9\transforms\b8a1e24077f5d0180f61eda0dca3b305\transformed\activity-1.9.2\res
+com.localbypass.app-startup-runtime-1.1.1-26 C:\Users\kirillnk\.gradle\caches\8.9\transforms\ba5609f44053814ab8a832f80d4733c8\transformed\startup-runtime-1.1.1\res
+com.localbypass.app-ui-unit-release-27 C:\Users\kirillnk\.gradle\caches\8.9\transforms\bacd462844b954a3f7134f1488d374b7\transformed\ui-unit-release\res
+com.localbypass.app-lifecycle-process-2.8.3-28 C:\Users\kirillnk\.gradle\caches\8.9\transforms\bcd310cea8e7eb3246866251c6bddb40\transformed\lifecycle-process-2.8.3\res
+com.localbypass.app-ui-graphics-release-29 C:\Users\kirillnk\.gradle\caches\8.9\transforms\bf57f44b5c742e2af9aa671052a010d8\transformed\ui-graphics-release\res
+com.localbypass.app-savedstate-1.2.1-30 C:\Users\kirillnk\.gradle\caches\8.9\transforms\bfc0a8e97503f9784b7c04b4b0f6e523\transformed\savedstate-1.2.1\res
+com.localbypass.app-core-ktx-1.13.1-31 C:\Users\kirillnk\.gradle\caches\8.9\transforms\c59526dd098f1c43bb44c5f18c08191b\transformed\core-ktx-1.13.1\res
+com.localbypass.app-ui-tooling-release-32 C:\Users\kirillnk\.gradle\caches\8.9\transforms\cd1b930c34e6f1c2cb7178ddd8642af1\transformed\ui-tooling-release\res
+com.localbypass.app-runtime-release-33 C:\Users\kirillnk\.gradle\caches\8.9\transforms\cdd04610314b28b013cd2f4789c8ac02\transformed\runtime-release\res
+com.localbypass.app-material-ripple-release-34 C:\Users\kirillnk\.gradle\caches\8.9\transforms\cfab5fbbb08e15755d9966bb6a3bf17e\transformed\material-ripple-release\res
+com.localbypass.app-customview-poolingcontainer-1.0.0-35 C:\Users\kirillnk\.gradle\caches\8.9\transforms\d12e7b1858f729d8317728116811bb8e\transformed\customview-poolingcontainer-1.0.0\res
+com.localbypass.app-lifecycle-runtime-ktx-release-36 C:\Users\kirillnk\.gradle\caches\8.9\transforms\d5b75f8e67b9cbaf15284ab46ab92774\transformed\lifecycle-runtime-ktx-release\res
+com.localbypass.app-lifecycle-runtime-compose-release-37 C:\Users\kirillnk\.gradle\caches\8.9\transforms\da92a1b0132db99cfa8bfd45efb6343c\transformed\lifecycle-runtime-compose-release\res
+com.localbypass.app-activity-compose-1.9.2-38 C:\Users\kirillnk\.gradle\caches\8.9\transforms\dd5de88faf2864fe224168ebda7bf90f\transformed\activity-compose-1.9.2\res
+com.localbypass.app-lifecycle-livedata-core-2.8.3-39 C:\Users\kirillnk\.gradle\caches\8.9\transforms\e10f38d0d759c95ff5817da204651b1c\transformed\lifecycle-livedata-core-2.8.3\res
+com.localbypass.app-emoji2-1.3.0-40 C:\Users\kirillnk\.gradle\caches\8.9\transforms\e65a4a93eb2815fe7b6e9667e5a45c9b\transformed\emoji2-1.3.0\res
+com.localbypass.app-activity-ktx-1.9.2-41 C:\Users\kirillnk\.gradle\caches\8.9\transforms\ef0b89a13d049127227af49b897aef7a\transformed\activity-ktx-1.9.2\res
+com.localbypass.app-lifecycle-viewmodel-release-42 C:\Users\kirillnk\.gradle\caches\8.9\transforms\f4a32bcfe6c2e09459c0a4871f77ce63\transformed\lifecycle-viewmodel-release\res
+com.localbypass.app-lite-43 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\build\generated\res\pngs\lite\debug
+com.localbypass.app-lite-44 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\build\generated\res\resValues\lite\debug
+com.localbypass.app-packageLiteDebugResources-45 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\build\intermediates\incremental\liteDebug\packageLiteDebugResources\merged.dir
+com.localbypass.app-packageLiteDebugResources-46 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\build\intermediates\incremental\liteDebug\packageLiteDebugResources\stripped.dir
+com.localbypass.app-liteDebug-47 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\build\intermediates\merged_res\liteDebug\mergeLiteDebugResources
+com.localbypass.app-debug-48 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\src\debug\res
+com.localbypass.app-lite-49 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\src\lite\res
+com.localbypass.app-liteDebug-50 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\src\liteDebug\res
+com.localbypass.app-main-51 C:\Users\kirillnk\Documents\Проект по умолчанию\localbb1\app\src\main\res

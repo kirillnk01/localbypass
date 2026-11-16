@@ -1,0 +1,19 @@
+/**
+ * Automatically generated file. DO NOT MODIFY
+ */
+package com.localbypass.app;
+
+public final class BuildConfig {
+  public static final boolean DEBUG = false;
+  public static final String APPLICATION_ID = "com.localbypass.app";
+  public static final String BUILD_TYPE = "release";
+  public static final String FLAVOR = "play";
+  public static final int VERSION_CODE = 146;
+  public static final String VERSION_NAME = "1.14.6";
+  // Field from default config.
+  public static final boolean FDROID = false;
+  // Field from default config.
+  public static final boolean LITE = false;
+  // Field from default config.
+  public static final String UPDATE_PROJECT = "kirillnk/localbypass";
+}

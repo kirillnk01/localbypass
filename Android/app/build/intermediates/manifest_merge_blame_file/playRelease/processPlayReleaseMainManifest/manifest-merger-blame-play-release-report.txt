@@ -1,0 +1,323 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.localbypass.app"
+4    android:versionCode="146"
+5    android:versionName="1.14.6" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Разрешения для сети и фоновой работы -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:5:5-67
+12-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:5:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:6:5-79
+13-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:6:22-76
+14    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+14-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:7:5-83
+14-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:7:22-80
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:8:5-77
+15-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+16-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:9:5-89
+16-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:9:22-86
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:10:5-77
+17-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:10:22-74
+18    <!-- Автоподбор работает с включённым экраном и после свёрнутого приложения -->
+19    <uses-permission android:name="android.permission.WAKE_LOCK" />
+19-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:12:5-68
+19-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:12:22-65
+20    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+20-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:13:5-81
+20-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:13:22-78
+21
+22    <!-- Для камеры (если используется в Vanta или QR) -->
+23    <uses-permission android:name="android.permission.CAMERA" />
+23-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:16:5-65
+23-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:16:22-62
+24
+25    <uses-feature
+25-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:17:5-85
+26        android:name="android.hardware.camera"
+26-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:17:19-57
+27        android:required="false" />
+27-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:17:58-82
+28
+29    <!-- Запрос на видимость лаунчеров для исключения приложений из VPN (Android 11+) -->
+30    <queries>
+30-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:20:5-25:15
+31        <intent>
+31-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:21:9-24:18
+32            <action android:name="android.intent.action.MAIN" />
+32-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:22:13-65
+32-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:22:21-62
+33
+34            <category android:name="android.intent.category.LAUNCHER" />
+34-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:23:13-73
+34-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:23:23-70
+35        </intent>
+36    </queries>
+37
+38    <permission
+38-->[androidx.core:core:1.13.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\02af13a7a09345a0b0210b95d515026a\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+39        android:name="com.localbypass.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+39-->[androidx.core:core:1.13.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\02af13a7a09345a0b0210b95d515026a\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+40        android:protectionLevel="signature" />
+40-->[androidx.core:core:1.13.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\02af13a7a09345a0b0210b95d515026a\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+41
+42    <uses-permission android:name="com.localbypass.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+42-->[androidx.core:core:1.13.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\02af13a7a09345a0b0210b95d515026a\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+42-->[androidx.core:core:1.13.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\02af13a7a09345a0b0210b95d515026a\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+43
+44    <application
+44-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:27:5-131:19
+45        android:name="com.localbypass.app.LocalBypassApp"
+45-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:28:9-39
+46        android:allowBackup="false"
+46-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:29:9-36
+47        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+47-->[androidx.core:core:1.13.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\02af13a7a09345a0b0210b95d515026a\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+48        android:extractNativeLibs="true"
+48-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:30:9-41
+49        android:icon="@drawable/ic_launcher"
+49-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:31:9-45
+50        android:label="@string/app_name"
+50-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:32:9-41
+51        android:supportsRtl="true"
+51-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:33:9-35
+52        android:theme="@style/Theme.LocalBypass" >
+52-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:34:9-49
+53
+54        <!-- Главный экран -->
+55        <activity
+55-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:37:9-48:20
+56            android:name="com.localbypass.app.MainActivity"
+56-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:38:13-41
+57            android:exported="true"
+57-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:39:13-36
+58            android:windowSoftInputMode="adjustResize" >
+58-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:40:13-55
+59            <intent-filter>
+59-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:41:13-44:29
+60                <action android:name="android.intent.action.MAIN" />
+60-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:22:13-65
+60-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:22:21-62
+61
+62                <category android:name="android.intent.category.LAUNCHER" />
+62-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:23:13-73
+62-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:23:23-70
+63            </intent-filter>
+64
+65            <meta-data
+65-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:45:13-47:53
+66                android:name="android.app.shortcuts"
+66-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:46:17-53
+67                android:resource="@xml/shortcuts" />
+67-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:47:17-50
+68        </activity>
+69
+70        <!-- ================================================================= -->
+71        <!-- ГЛАВНЫЙ СЕРВИС VPN (ОТВЕЧАЕТ ЗА КНОПКУ "ВКЛЮЧИТЬ AETHER") -->
+72        <!-- ================================================================= -->
+73        <service
+73-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:53:9-65:19
+74            android:name="com.localbypass.app.vpn.AetherVpnService"
+74-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:54:13-49
+75            android:exported="false"
+75-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:55:13-37
+76            android:foregroundServiceType="specialUse"
+76-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:57:13-55
+77            android:permission="android.permission.BIND_VPN_SERVICE"
+77-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:56:13-69
+78            android:process=":aether" >
+78-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:58:13-38
+79            <intent-filter>
+79-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:59:13-61:29
+80                <action android:name="android.net.VpnService" />
+80-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:60:17-65
+80-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:60:25-62
+81            </intent-filter>
+82
+83            <property
+83-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:62:13-64:65
+84                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+84-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:63:17-76
+85                android:value="VPN-обход блокировок (ByeDPI)" />
+85-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:64:17-62
+86        </service>
+87
+88        <!-- ================================================================= -->
+89        <!-- СЕРВИС АВТОПОДБОРА (РАБОТАЕТ ЧЕРЕЗ SOCKS, НЕ ТРОГАЕТ VPN-СЛОТ) -->
+90        <!-- ================================================================= -->
+91        <service
+91-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:70:9-73:40
+92            android:name="com.localbypass.app.vpn.AetherProbeService"
+92-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:71:13-51
+93            android:exported="false"
+93-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:72:13-37
+94            android:process=":probe" />
+94-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:73:13-37
+95
+96        <!-- ================================================================= -->
+97        <!-- СЕРВИС АВТОПОДБОРА В ФОНЕ (FOREGROUND + WAKELOCK) -->
+98        <!-- ================================================================= -->
+99        <service
+99-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:78:9-85:19
+100            android:name="com.localbypass.app.vpn.AutopickService"
+100-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:79:13-48
+101            android:exported="false"
+101-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:80:13-37
+102            android:foregroundServiceType="specialUse" >
+102-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:81:13-55
+103            <property
+103-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:62:13-64:65
+104                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+104-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:63:17-76
+105                android:value="Подбор рабочей конфигурации обхода блокировок" />
+105-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:64:17-62
+106        </service>
+107
+108        <!-- ================================================================= -->
+109        <!-- СЕРВИС ТЕЛЕГРАМ-ПРОКСИ (VANTA) -->
+110        <!-- ================================================================= -->
+111        <service
+111-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:90:9-97:19
+112            android:name="com.localbypass.app.tg.VantaProxyService"
+112-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:91:13-49
+113            android:exported="false"
+113-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:92:13-37
+114            android:foregroundServiceType="specialUse" >
+114-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:93:13-55
+115            <property
+115-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:62:13-64:65
+116                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+116-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:63:17-76
+117                android:value="Локальный MTProto-прокси для Telegram" />
+117-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:64:17-62
+118        </service>
+119
+120        <!-- Плитка в шторке быстрых настроек -->
+121        <service
+121-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:100:9-109:19
+122            android:name="com.localbypass.app.vpn.AetherTileService"
+122-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:101:13-50
+123            android:exported="true"
+123-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:102:13-36
+124            android:icon="@drawable/ic_tile"
+124-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:103:13-45
+125            android:label="Aether"
+125-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:104:13-35
+126            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" >
+126-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:105:13-77
+127            <intent-filter>
+127-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:106:13-108:29
+128                <action android:name="android.service.quicksettings.action.QS_TILE" />
+128-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:107:17-87
+128-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:107:25-84
+129            </intent-filter>
+130        </service>
+131
+132        <!-- Автозапуск при перезагрузке телефона -->
+133        <receiver
+133-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:112:9-118:20
+134            android:name="com.localbypass.app.vpn.BootReceiver"
+134-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:113:13-45
+135            android:exported="true" >
+135-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:114:13-36
+136            <intent-filter>
+136-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:115:13-117:29
+137                <action android:name="android.intent.action.BOOT_COMPLETED" />
+137-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:116:17-79
+137-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:116:25-76
+138            </intent-filter>
+139        </receiver>
+140
+141        <!-- FileProvider для сохранения/загрузки конфигов -->
+142        <provider
+143            android:name="androidx.core.content.FileProvider"
+143-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:122:13-62
+144            android:authorities="com.localbypass.app.fileprovider"
+144-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:123:13-64
+145            android:exported="false"
+145-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:124:13-37
+146            android:grantUriPermissions="true" >
+146-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:125:13-47
+147            <meta-data
+147-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:126:13-128:54
+148                android:name="android.support.FILE_PROVIDER_PATHS"
+148-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:127:17-67
+149                android:resource="@xml/file_paths" />
+149-->C:\dev\localbb1\app\src\main\AndroidManifest.xml:128:17-51
+150        </provider>
+151        <provider
+151-->[androidx.emoji2:emoji2:1.3.0] C:\Users\kirillnk\.gradle\caches\8.9\transforms\e65a4a93eb2815fe7b6e9667e5a45c9b\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+152            android:name="androidx.startup.InitializationProvider"
+152-->[androidx.emoji2:emoji2:1.3.0] C:\Users\kirillnk\.gradle\caches\8.9\transforms\e65a4a93eb2815fe7b6e9667e5a45c9b\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+153            android:authorities="com.localbypass.app.androidx-startup"
+153-->[androidx.emoji2:emoji2:1.3.0] C:\Users\kirillnk\.gradle\caches\8.9\transforms\e65a4a93eb2815fe7b6e9667e5a45c9b\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+154            android:exported="false" >
+154-->[androidx.emoji2:emoji2:1.3.0] C:\Users\kirillnk\.gradle\caches\8.9\transforms\e65a4a93eb2815fe7b6e9667e5a45c9b\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+155            <meta-data
+155-->[androidx.emoji2:emoji2:1.3.0] C:\Users\kirillnk\.gradle\caches\8.9\transforms\e65a4a93eb2815fe7b6e9667e5a45c9b\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+156                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+156-->[androidx.emoji2:emoji2:1.3.0] C:\Users\kirillnk\.gradle\caches\8.9\transforms\e65a4a93eb2815fe7b6e9667e5a45c9b\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+157                android:value="androidx.startup" />
+157-->[androidx.emoji2:emoji2:1.3.0] C:\Users\kirillnk\.gradle\caches\8.9\transforms\e65a4a93eb2815fe7b6e9667e5a45c9b\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+158            <meta-data
+158-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\kirillnk\.gradle\caches\8.9\transforms\bcd310cea8e7eb3246866251c6bddb40\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+159                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+159-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\kirillnk\.gradle\caches\8.9\transforms\bcd310cea8e7eb3246866251c6bddb40\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+160                android:value="androidx.startup" />
+160-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\kirillnk\.gradle\caches\8.9\transforms\bcd310cea8e7eb3246866251c6bddb40\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+161            <meta-data
+161-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+162                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+162-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+163                android:value="androidx.startup" />
+163-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+164        </provider>
+165
+166        <receiver
+166-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+167            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+167-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+168            android:directBootAware="false"
+168-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+169            android:enabled="true"
+169-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+170            android:exported="true"
+170-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+171            android:permission="android.permission.DUMP" >
+171-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+172            <intent-filter>
+172-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+173                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+173-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+173-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+174            </intent-filter>
+175            <intent-filter>
+175-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+176                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+176-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+176-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+177            </intent-filter>
+178            <intent-filter>
+178-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+179                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+180            </intent-filter>
+181            <intent-filter>
+181-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+182                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+182-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+182-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kirillnk\.gradle\caches\8.9\transforms\471bf3f6b4de82b27e269ab973253079\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+183            </intent-filter>
+184        </receiver>
+185    </application>
+186
+187</manifest>

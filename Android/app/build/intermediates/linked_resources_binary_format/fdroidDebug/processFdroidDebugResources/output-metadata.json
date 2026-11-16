@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "LINKED_RESOURCES_BINARY_FORMAT",
+    "kind": "Directory"
+  },
+  "applicationId": "com.localbypass.app",
+  "variantName": "fdroidDebug",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 146,
+      "versionName": "1.14.6_fdroid",
+      "outputFile": "linked-resources-binary-format-fdroidDebug.ap_"
+    }
+  ],
+  "elementType": "File"
+}
