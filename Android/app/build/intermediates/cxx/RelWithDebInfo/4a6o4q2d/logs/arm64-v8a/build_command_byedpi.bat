@@ -1,5 +1,0 @@
-@echo off
-"C:\\Users\\kirillnk\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
-  -C ^
-  "C:\\dev\\localbb1\\app\\.cxx\\RelWithDebInfo\\4a6o4q2d\\arm64-v8a" ^
-  byedpi

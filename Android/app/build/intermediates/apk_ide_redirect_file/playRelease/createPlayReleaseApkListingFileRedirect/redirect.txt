@@ -1,2 +1,0 @@
-#- File Locator -
-listingFile=../../../../../../../../lb/app/play/release/output-metadata.json
