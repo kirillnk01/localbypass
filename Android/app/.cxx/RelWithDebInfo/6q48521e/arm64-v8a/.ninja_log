@@ -1,0 +1,11 @@
+# ninja log v5
+20	270	8165518256881302	CMakeFiles/byedpi.dir/hev-jni.c.o	406544effe5b3422
+17	274	8165518256911267	CMakeFiles/byedpi.dir/byedpi-jni.c.o	86b722c1cb6de0b2
+0	286	8165518257111312	CMakeFiles/byedpi.dir/byedpi/conev.c.o	b7354b66633f4bed
+7	307	8165518257321286	CMakeFiles/byedpi.dir/byedpi/mpool.c.o	103a9deccdf640a7
+4	334	8165518257586574	CMakeFiles/byedpi.dir/byedpi/desync.c.o	5d2b06e1e664bac
+10	353	8165518257766565	CMakeFiles/byedpi.dir/byedpi/packets.c.o	36e3b6312cd46115
+3	358	8165518257796562	CMakeFiles/byedpi.dir/byedpi/extend.c.o	983669e66a023e04
+14	375	8165518257996570	CMakeFiles/byedpi.dir/byedpi/proxy.c.o	b44113f085950626
+6	385	8165518258076548	CMakeFiles/byedpi.dir/byedpi/main.c.o	d7850a3d7ef2dedb
+386	558	8165518259791987	C:/dev/localbb1/app/build/intermediates/cxx/RelWithDebInfo/6q48521e/obj/arm64-v8a/libbyedpi.so	eab5d85a3c17dad8
