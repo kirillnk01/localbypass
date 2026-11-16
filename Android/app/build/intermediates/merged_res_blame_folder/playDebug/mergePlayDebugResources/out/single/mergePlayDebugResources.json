@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.localbypass.app-playDebug-47:/xml_file_paths.xml.flat",
+        "source": "com.localbypass.app-main-49:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.localbypass.app-playDebug-47:/xml_shortcuts.xml.flat",
+        "source": "com.localbypass.app-main-49:/xml/shortcuts.xml"
+    },
+    {
+        "merged": "com.localbypass.app-playDebug-47:/drawable_ic_launcher.xml.flat",
+        "source": "com.localbypass.app-main-49:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.localbypass.app-playDebug-47:/drawable_ic_tile.xml.flat",
+        "source": "com.localbypass.app-main-49:/drawable/ic_tile.xml"
+    }
+]

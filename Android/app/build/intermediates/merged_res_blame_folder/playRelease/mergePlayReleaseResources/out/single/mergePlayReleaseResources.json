@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.localbypass.app-playRelease-43:/xml_file_paths.xml.flat",
+        "source": "com.localbypass.app-main-44:/xml/file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\kirillnk\\.gradle\\daemon\\8.9\\com.localbypass.app-playRelease-43:\\xml_shortcuts.xml.flat",
+        "source": "C:\\Users\\kirillnk\\.gradle\\daemon\\8.9\\com.localbypass.app-main-44:\\xml\\shortcuts.xml"
+    },
+    {
+        "merged": "C:\\Users\\kirillnk\\.gradle\\daemon\\8.9\\com.localbypass.app-playRelease-43:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\kirillnk\\.gradle\\daemon\\8.9\\com.localbypass.app-main-44:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\kirillnk\\.gradle\\daemon\\8.9\\com.localbypass.app-playRelease-43:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\kirillnk\\.gradle\\daemon\\8.9\\com.localbypass.app-main-44:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\kirillnk\\.gradle\\daemon\\8.9\\com.localbypass.app-playRelease-43:\\drawable_ic_tile.xml.flat",
+        "source": "C:\\Users\\kirillnk\\.gradle\\daemon\\8.9\\com.localbypass.app-main-44:\\drawable\\ic_tile.xml"
+    }
+]

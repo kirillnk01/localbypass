@@ -1,0 +1,190 @@
+ninja: Entering directory `C:\dev\localbb1\app\.cxx\RelWithDebInfo\6q48521e\armeabi-v7a'
+[1/10] Building C object CMakeFiles/byedpi.dir/hev-jni.c.o
+In file included from C:/dev/localbb1/app/src/main/cpp/hev-jni.c:5:
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+2 warnings generated.
+[2/10] Building C object CMakeFiles/byedpi.dir/byedpi-jni.c.o
+In file included from C:/dev/localbb1/app/src/main/cpp/byedpi-jni.c:8:
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+5 warnings generated.
+[3/10] Building C object CMakeFiles/byedpi.dir/byedpi/conev.c.o
+In file included from C:/dev/localbb1/app/src/main/cpp/byedpi/conev.c:7:
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+5 warnings generated.
+[4/10] Building C object CMakeFiles/byedpi.dir/byedpi/mpool.c.o
+C:/dev/localbb1/app/src/main/cpp/byedpi/mpool.c:196:39: warning: format specifies type 'intmax_t *' (aka 'long long *') but the argument has type 'time_t *' (aka 'long *') [-Wformat]
+  195 |         int c = fscanf(in, "0 %39s %d %hu %jd %255s\n", 
+      |                                           ~~~
+      |                                           %ld
+  196 |             addr_str, &bitlen, &port, &cache_time, host);
+      |                                       ^~~~~~~~~~~
+1 warning generated.
+[5/10] Building C object CMakeFiles/byedpi.dir/byedpi/desync.c.o
+In file included from C:/dev/localbb1/app/src/main/cpp/byedpi/desync.c:30:
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/desync.c:90:12: warning: comparison of integers of different signs: 'socklen_t' (aka 'int') and 'unsigned int' [-Wsign-compare]
+   90 |     if (ts <= offsetof(struct tcp_info, tcpi_notsent_bytes)) {
+      |         ~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/dev/localbb1/app/src/main/cpp/byedpi/desync.c:30:
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/desync.c:579:58: warning: format specifies type 'long' but the argument has type 'ssize_t' (aka 'int') [-Wformat]
+  579 |             LOG(LOG_E, "pos reduced: %ld -> %ld\n", pos, n);
+      |                                             ~~~          ^
+      |                                             %zd
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:48: note: expanded from macro 'LOG'
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                         ~~~    ^~~~~~~~~~~
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+19 warnings generated.
+[6/10] Building C object CMakeFiles/byedpi.dir/byedpi/extend.c.o
+In file included from C:/dev/localbb1/app/src/main/cpp/byedpi/extend.c:20:
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+11 warnings generated.
+[7/10] Building C object CMakeFiles/byedpi.dir/byedpi/packets.c.o
+C:/dev/localbb1/app/src/main/cpp/byedpi/packets.c:48:35: warning: unknown attribute 'nonstring' ignored [-Wunknown-attributes]
+   48 | char http_data[43] __attribute__((nonstring)) = {
+      |                                   ^~~~~~~~~
+1 warning generated.
+[8/10] Building C object CMakeFiles/byedpi.dir/byedpi/proxy.c.o
+In file included from C:/dev/localbb1/app/src/main/cpp/byedpi/proxy.c:13:
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+23 warnings generated.
+[9/10] Building C object CMakeFiles/byedpi.dir/byedpi/main.c.o
+In file included from C:/dev/localbb1/app/src/main/cpp/byedpi/main.c:11:
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:44: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                            ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+   65 |         __android_log_print(s, "proxy", str, ##__VA_ARGS__)
+      |                                              ^
+C:/dev/localbb1/app/src/main/cpp/byedpi/error.h:65:46: warning: token pasting of ',' and __VA_ARGS__ is a GNU extension [-Wgnu-zero-variadic-macro-arguments]
+8 warnings generated.
+[10/10] Linking C shared library C:\dev\localbb1\app\build\intermediates\cxx\RelWithDebInfo\6q48521e\obj\armeabi-v7a\libbyedpi.so
