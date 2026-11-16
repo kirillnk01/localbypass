@@ -1,1 +1,0 @@
-C:\Users\kirillnk\Desktop\LocalBypass-lite\app\src\main\cpp\CMakeLists.txt

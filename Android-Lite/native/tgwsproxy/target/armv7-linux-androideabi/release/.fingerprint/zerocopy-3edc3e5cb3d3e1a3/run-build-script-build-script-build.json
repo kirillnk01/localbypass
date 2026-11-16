@@ -1,1 +1,0 @@
-{"rustc":222933465615791797,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[79267046858109197,"build_script_build",false,12788532932490200196]],"local":[{"RerunIfChanged":{"output":"armv7-linux-androideabi\\release\\build\\zerocopy-3edc3e5cb3d3e1a3\\output","paths":["build.rs","Cargo.toml"]}}],"rustflags":[],"config":0,"compile_kind":0}
