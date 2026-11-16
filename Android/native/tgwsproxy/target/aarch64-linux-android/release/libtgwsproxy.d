@@ -1,1 +1,0 @@
-C:\lb\native\tgwsproxy\target\aarch64-linux-android\release\libtgwsproxy.so: C:\lb\native\tgwsproxy\src\balancer.rs C:\lb\native\tgwsproxy\src\cfproxy.rs C:\lb\native\tgwsproxy\src\config.rs C:\lb\native\tgwsproxy\src\crypto.rs C:\lb\native\tgwsproxy\src\faketls.rs C:\lb\native\tgwsproxy\src\lib.rs C:\lb\native\tgwsproxy\src\proxy.rs C:\lb\native\tgwsproxy\src\ws.rs
