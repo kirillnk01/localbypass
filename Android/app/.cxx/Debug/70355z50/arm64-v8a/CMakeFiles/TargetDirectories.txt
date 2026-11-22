@@ -1,0 +1,3 @@
+C:/dev/Android/app/.cxx/Debug/70355z50/arm64-v8a/CMakeFiles/byedpi.dir
+C:/dev/Android/app/.cxx/Debug/70355z50/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/dev/Android/app/.cxx/Debug/70355z50/arm64-v8a/CMakeFiles/rebuild_cache.dir

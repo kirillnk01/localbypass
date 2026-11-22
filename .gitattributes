@@ -1,0 +1,5 @@
+папка filter=lfs diff=lfs merge=lfs -text
+12 filter=lfs diff=lfs merge=lfs -text
+/releases/1.14.8/LocalBypass-Windows-Setup.exe filter=lfs diff=lfs merge=lfs -text
+C:/Users/kirillnk/Desktop/Новая filter=lfs diff=lfs merge=lfs -text
+C:/Users/kirillnk/Desktop/Новая[[:space:]]папка[[:space:]](12)/releases/1.14.8/LocalBypass-Windows-Setup.exe filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,706 @@
+<Window x:Class="LocalBypassInstaller.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource WindowTitle}"
+        Width="800"
+        Height="620"
+        MinWidth="800"
+        MinHeight="620"
+        WindowStyle="None"
+        AllowsTransparency="False"
+        Background="{DynamicResource WindowBackgroundBrush}"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        ShowInTaskbar="True"
+        Icon="/Assets/icon.png"
+        FontFamily="Segoe UI Variable Text, Segoe UI"
+        FontSize="13"
+        Foreground="{DynamicResource OnSurfaceBrush}"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
+        TextOptions.TextFormattingMode="Display"
+        TextOptions.TextRenderingMode="ClearType"
+        Loaded="Window_Loaded"
+        Closing="Window_Closing"
+        KeyDown="Window_KeyDown">
+
+    <!-- A real window frame (instead of AllowsTransparency) keeps ClearType text
+         and hardware rendering, so the UI stays crisp instead of blurry. -->
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0"
+                      ResizeBorderThickness="0"
+                      GlassFrameThickness="0"
+                      CornerRadius="24"
+                      UseAeroCaptionButtons="False" />
+    </WindowChrome.WindowChrome>
+
+    <Grid Margin="0">
+        <Border x:Name="WindowSurface"
+                CornerRadius="24"
+                Background="{DynamicResource WindowBackgroundBrush}"
+                BorderBrush="{DynamicResource WindowBorderBrush}"
+                BorderThickness="1">
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="64" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <!-- Custom draggable title bar -->
+                <Grid Grid.Row="0"
+                      Background="Transparent"
+                      MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                    <StackPanel Orientation="Horizontal"
+                                Margin="26,0,0,0"
+                                VerticalAlignment="Center">
+                        <Border Width="30"
+                                Height="30"
+                                CornerRadius="10"
+                                Background="{DynamicResource PrimaryContainerBrush}">
+                            <Image Source="/Assets/icon.png"
+                                   Width="23"
+                                   Height="23"
+                                   RenderOptions.BitmapScalingMode="HighQuality" />
+                        </Border>
+                        <TextBlock Text="{DynamicResource AppName}"
+                                   Margin="11,0,0,0"
+                                   VerticalAlignment="Center"
+                                   FontSize="14"
+                                   FontWeight="SemiBold"
+                                   Foreground="{DynamicResource OnSurfaceBrush}" />
+                        <Border x:Name="ModeChip"
+                                Style="{StaticResource ChipStyle}"
+                                Margin="11,0,0,0"
+                                VerticalAlignment="Center">
+                            <TextBlock x:Name="ModeChipText"
+                                       Text="{DynamicResource ModeInstall}"
+                                       FontSize="9"
+                                       FontWeight="Bold"
+                                       Foreground="{DynamicResource OnPrimaryContainerBrush}" />
+                        </Border>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Center"
+                                Margin="0,0,18,0">
+                        <Button x:Name="ThemeButton"
+                                Style="{StaticResource WindowIconButtonStyle}"
+                                Click="Theme_Click"
+                                ToolTip="{DynamicResource ThemeTooltipLight}">
+                            <Path x:Name="ThemeIconPath"
+                                  Data="M 9.8,2.3 A 6,6 0 1 0 13.7,9.9 A 4.6,4.6 0 0 1 9.8,2.3 Z"
+                                  Stroke="{DynamicResource OnSurfaceVariantBrush}"
+                                  StrokeThickness="1.3"
+                                  StrokeStartLineCap="Round"
+                                  StrokeEndLineCap="Round"
+                                  StrokeLineJoin="Round"
+                                  Width="16"
+                                  Height="16"
+                                  Stretch="None" />
+                        </Button>
+                        <Button x:Name="LanguageButton"
+                                Style="{StaticResource WindowIconButtonStyle}"
+                                Width="36"
+                                Margin="2,0,2,0"
+                                Click="Language_Click"
+                                ToolTip="{DynamicResource LanguageTooltip}">
+                            <TextBlock x:Name="LanguageButtonText"
+                                       Text="{DynamicResource LanguageSwitchLabel}"
+                                       FontSize="10"
+                                       FontWeight="Bold"
+                                       Foreground="{DynamicResource OnSurfaceVariantBrush}" />
+                        </Button>
+                        <Button Style="{StaticResource WindowIconButtonStyle}"
+                                Click="Minimize_Click"
+                                ToolTip="{DynamicResource MinimizeTooltip}">
+                            <Path Data="M 3.5,8 L 12.5,8"
+                                  Stroke="{DynamicResource OnSurfaceVariantBrush}"
+                                  StrokeThickness="1.4"
+                                  StrokeStartLineCap="Round"
+                                  StrokeEndLineCap="Round"
+                                  Width="16"
+                                  Height="16"
+                                  Stretch="None" />
+                        </Button>
+                        <Button Style="{StaticResource CloseIconButtonStyle}"
+                                Click="Close_Click"
+                                ToolTip="{DynamicResource CloseTooltip}"
+                                Margin="4,0,0,0">
+                            <Path Data="M 4.2,4.2 L 11.8,11.8 M 11.8,4.2 L 4.2,11.8"
+                                  Stroke="{DynamicResource OnSurfaceVariantBrush}"
+                                  StrokeThickness="1.4"
+                                  StrokeStartLineCap="Round"
+                                  StrokeEndLineCap="Round"
+                                  Width="16"
+                                  Height="16"
+                                  Stretch="None" />
+                        </Button>
+                    </StackPanel>
+
+                    <Border Height="1"
+                            VerticalAlignment="Bottom"
+                            Background="{DynamicResource OutlineVariantBrush}"
+                            Opacity="0.55" />
+                </Grid>
+
+                <Grid Grid.Row="1" Margin="26,4,26,24">
+
+                    <!-- Welcome / first install -->
+                    <Grid x:Name="WelcomeView" Visibility="Collapsed">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="286" />
+                        </Grid.ColumnDefinitions>
+
+                        <Border Style="{StaticResource CardStyle}" Padding="28,26">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <Border Width="66"
+                                        Height="66"
+                                        CornerRadius="22"
+                                        Background="{DynamicResource HeroGradientBrush}"
+                                        HorizontalAlignment="Left">
+                                    <Image Source="/Assets/icon.png"
+                                           Width="44"
+                                           Height="44"
+                                           RenderOptions.BitmapScalingMode="HighQuality" />
+                                </Border>
+
+                                <TextBlock Grid.Row="1"
+                                           Style="{StaticResource HeadlineStyle}"
+                                           Text="{DynamicResource WelcomeTitle}"
+                                           Margin="0,18,0,0" />
+
+                                <TextBlock Grid.Row="2"
+                                           Style="{StaticResource BodyStyle}"
+                                           Text="{DynamicResource WelcomeSubtitle}"
+                                           Margin="0,10,0,0" />
+
+                                <Border Grid.Row="3"
+                                        Background="{DynamicResource SurfaceTintBrush}"
+                                        CornerRadius="16"
+                                        Padding="14,11"
+                                        Margin="0,20,0,0"
+                                        HorizontalAlignment="Stretch">
+                                    <StackPanel>
+                                        <TextBlock Text="{DynamicResource WelcomePathLabel}"
+                                                   Style="{StaticResource SectionLabelStyle}" />
+                                        <Grid Margin="0,5,0,0">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+                                            <Path Data="M 2,3.5 L 5.5,3.5 L 7.2,5.4 L 13.5,5.4 L 13.5,12.5 L 2,12.5 Z"
+                                                  Fill="{DynamicResource PrimaryBrush}"
+                                                  Width="13"
+                                                  Height="13"
+                                                  Stretch="Uniform"
+                                                  VerticalAlignment="Center" />
+                                            <TextBlock x:Name="InstallPathText"
+                                                       Grid.Column="1"
+                                                       Margin="9,0,0,0"
+                                                       FontSize="11.5"
+                                                       Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                                       TextTrimming="CharacterEllipsis"
+                                                       VerticalAlignment="Center" />
+                                        </Grid>
+                                    </StackPanel>
+                                </Border>
+
+                                <Border Grid.Row="4"
+                                        Background="{DynamicResource SurfaceTintBrush}"
+                                        CornerRadius="16"
+                                        Padding="14,12"
+                                        Margin="0,18,0,0"
+                                        VerticalAlignment="Top">
+                                    <TextBlock Text="{DynamicResource WelcomeTip}"
+                                               FontSize="11"
+                                               Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                               TextWrapping="Wrap"
+                                               LineHeight="16"
+                                               LineStackingStrategy="BlockLineHeight" />
+                                </Border>
+
+                                <Grid Grid.Row="5" Margin="0,20,0,0">
+                                    <TextBlock Text="{DynamicResource WelcomeFootnote}"
+                                               FontSize="10.5"
+                                               Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                               VerticalAlignment="Center" />
+                                    <Button Content="{DynamicResource InstallButton}"
+                                            Style="{StaticResource PrimaryButtonStyle}"
+                                            Width="196"
+                                            HorizontalAlignment="Right"
+                                            Click="Install_Click" />
+                                </Grid>
+                            </Grid>
+                        </Border>
+
+                        <Border Grid.Column="1"
+                                Style="{StaticResource CardStyle}"
+                                Margin="14,0,0,0"
+                                Padding="20,22">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <TextBlock Text="{DynamicResource WelcomeFeaturesTitle}"
+                                           Style="{StaticResource SectionLabelStyle}" />
+
+                                <StackPanel Grid.Row="1" Margin="0,16,0,0">
+                                    <Grid Margin="0,0,0,18">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Border Style="{StaticResource FeatureIconStyle}">
+                                            <Path Data="M 2,3.5 L 5.5,3.5 L 7.2,5.4 L 13.5,5.4 L 13.5,12.5 L 2,12.5 Z"
+                                                  Fill="{DynamicResource PrimaryBrush}"
+                                                  Width="16"
+                                                  Height="16"
+                                                  Stretch="Uniform"
+                                                  HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center" />
+                                        </Border>
+                                        <StackPanel Grid.Column="1" Margin="11,0,0,0">
+                                            <TextBlock Text="{DynamicResource FeatureFilesTitle}"
+                                                       Style="{StaticResource FeatureTitleStyle}" />
+                                            <TextBlock Text="{DynamicResource FeatureFilesText}"
+                                                       Style="{StaticResource FeatureTextStyle}"
+                                                       Margin="0,2,0,0" />
+                                        </StackPanel>
+                                    </Grid>
+
+                                    <Grid Margin="0,0,0,18">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Border Style="{StaticResource FeatureIconStyle}">
+                                            <Path Data="M 5.2,3.2 L 2.2,8 L 5.2,12.8 M 10.8,3.2 L 13.8,8 L 10.8,12.8"
+                                                  Stroke="{DynamicResource PrimaryBrush}"
+                                                  StrokeThickness="1.5"
+                                                  StrokeStartLineCap="Round"
+                                                  StrokeEndLineCap="Round"
+                                                  StrokeLineJoin="Round"
+                                                  Width="16"
+                                                  Height="16"
+                                                  Stretch="Uniform"
+                                                  HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center" />
+                                        </Border>
+                                        <StackPanel Grid.Column="1" Margin="11,0,0,0">
+                                            <TextBlock Text="{DynamicResource FeaturePythonTitle}"
+                                                       Style="{StaticResource FeatureTitleStyle}" />
+                                            <TextBlock Text="{DynamicResource FeaturePythonText}"
+                                                       Style="{StaticResource FeatureTextStyle}"
+                                                       Margin="0,2,0,0" />
+                                        </StackPanel>
+                                    </Grid>
+
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Border Style="{StaticResource FeatureIconStyle}">
+                                            <Path Data="M 3,3 H 8 V 8 H 3 Z M 9,3 H 14 V 8 H 9 Z M 3,9 H 8 V 14 H 3 Z M 9,9 H 14 V 14 H 9 Z"
+                                                  Fill="{DynamicResource PrimaryBrush}"
+                                                  Width="16"
+                                                  Height="16"
+                                                  Stretch="Uniform"
+                                                  HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center" />
+                                        </Border>
+                                        <StackPanel Grid.Column="1" Margin="11,0,0,0">
+                                            <TextBlock Text="{DynamicResource FeatureLibrariesTitle}"
+                                                       Style="{StaticResource FeatureTitleStyle}" />
+                                            <TextBlock Text="{DynamicResource FeatureLibrariesText}"
+                                                       Style="{StaticResource FeatureTextStyle}"
+                                                       Margin="0,2,0,0" />
+                                        </StackPanel>
+                                    </Grid>
+                                </StackPanel>
+
+                                <Border Grid.Row="3"
+                                        Background="{DynamicResource SurfaceTintBrush}"
+                                        CornerRadius="16"
+                                        Padding="14,11">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Path Data="M 8,1.5 L 13.5,3.8 V 8 C 13.5,11 11.2,13.2 8,14.5 C 4.8,13.2 2.5,11 2.5,8 V 3.8 Z"
+                                              Fill="{DynamicResource SuccessBrush}"
+                                              Width="15"
+                                              Height="15"
+                                              Stretch="Uniform"
+                                              VerticalAlignment="Center" />
+                                        <TextBlock Text="{DynamicResource WelcomeAdminFree}"
+                                                   Margin="9,0,0,0"
+                                                   FontSize="10.5"
+                                                   Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                                   TextWrapping="Wrap"
+                                                   VerticalAlignment="Center" />
+                                    </StackPanel>
+                                </Border>
+                            </Grid>
+                        </Border>
+                    </Grid>
+
+                    <!-- Progress -->
+                    <Grid x:Name="ProgressView" Visibility="Collapsed">
+                        <Border Style="{StaticResource CardStyle}" Padding="28,24">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <Grid Grid.Row="0">
+                                    <TextBlock x:Name="ProgressTitle"
+                                               Style="{StaticResource HeadlineStyle}"
+                                               FontSize="22"
+                                               Text="{DynamicResource ProgressInstallingTitle}"
+                                               VerticalAlignment="Center"
+                                               Margin="0,0,96,0" />
+                                    <Border Background="{DynamicResource SecondaryContainerBrush}"
+                                            CornerRadius="13"
+                                            Padding="13,5"
+                                            HorizontalAlignment="Right"
+                                            VerticalAlignment="Center">
+                                        <TextBlock x:Name="PercentText"
+                                                   Text="…"
+                                                   FontSize="12"
+                                                   FontWeight="SemiBold"
+                                                   Foreground="{DynamicResource PrimaryBrush}" />
+                                    </Border>
+                                </Grid>
+
+                                <TextBlock x:Name="StatusText"
+                                           Grid.Row="1"
+                                           Margin="0,6,0,0"
+                                           Style="{StaticResource BodyStyle}"
+                                           FontSize="13"
+                                           Text="{DynamicResource StatusReady}" />
+
+                                <ProgressBar x:Name="StageProgressBar"
+                                             Grid.Row="2"
+                                             Margin="0,18,0,0"
+                                             Style="{StaticResource MaterialProgressBarStyle}"
+                                             Minimum="0"
+                                             Maximum="100"
+                                             Value="0"
+                                             VerticalAlignment="Center" />
+
+                                <StackPanel Grid.Row="3"
+                                            Orientation="Horizontal"
+                                            Margin="0,18,0,0">
+                                    <Border x:Name="StepFilesChip" Style="{StaticResource StepChipStyle}">
+                                        <StackPanel Orientation="Horizontal">
+                                            <Border x:Name="StepFilesDot"
+                                                    Width="20"
+                                                    Height="20"
+                                                    CornerRadius="10"
+                                                    Background="{DynamicResource SecondaryContainerBrush}">
+                                                <TextBlock x:Name="StepFilesDotText"
+                                                           Text="1"
+                                                           FontSize="10"
+                                                           FontWeight="SemiBold"
+                                                           Foreground="{DynamicResource PrimaryBrush}"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Center" />
+                                            </Border>
+                                            <TextBlock x:Name="StepFilesLabel"
+                                                       Text="{DynamicResource StepFiles}"
+                                                       Margin="7,0,2,0"
+                                                       FontSize="11.5"
+                                                       Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                                       VerticalAlignment="Center" />
+                                        </StackPanel>
+                                    </Border>
+
+                                    <Border x:Name="StepPythonChip" Style="{StaticResource StepChipStyle}">
+                                        <StackPanel Orientation="Horizontal">
+                                            <Border x:Name="StepPythonDot"
+                                                    Width="20"
+                                                    Height="20"
+                                                    CornerRadius="10"
+                                                    Background="{DynamicResource SecondaryContainerBrush}">
+                                                <TextBlock x:Name="StepPythonDotText"
+                                                           Text="2"
+                                                           FontSize="10"
+                                                           FontWeight="SemiBold"
+                                                           Foreground="{DynamicResource PrimaryBrush}"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Center" />
+                                            </Border>
+                                            <TextBlock x:Name="StepPythonLabel"
+                                                       Text="{DynamicResource StepPython}"
+                                                       Margin="7,0,2,0"
+                                                       FontSize="11.5"
+                                                       Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                                       VerticalAlignment="Center" />
+                                        </StackPanel>
+                                    </Border>
+
+                                    <Border x:Name="StepLibsChip" Style="{StaticResource StepChipStyle}">
+                                        <StackPanel Orientation="Horizontal">
+                                            <Border x:Name="StepLibsDot"
+                                                    Width="20"
+                                                    Height="20"
+                                                    CornerRadius="10"
+                                                    Background="{DynamicResource SecondaryContainerBrush}">
+                                                <TextBlock x:Name="StepLibsDotText"
+                                                           Text="3"
+                                                           FontSize="10"
+                                                           FontWeight="SemiBold"
+                                                           Foreground="{DynamicResource PrimaryBrush}"
+                                                           HorizontalAlignment="Center"
+                                                           VerticalAlignment="Center" />
+                                            </Border>
+                                            <TextBlock x:Name="StepLibsLabel"
+                                                       Text="{DynamicResource StepLibraries}"
+                                                       Margin="7,0,2,0"
+                                                       FontSize="11.5"
+                                                       Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                                       VerticalAlignment="Center" />
+                                        </StackPanel>
+                                    </Border>
+                                </StackPanel>
+
+                                <Grid Grid.Row="4" Margin="0,16,0,0">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="*" />
+                                    </Grid.RowDefinitions>
+
+                                    <Border Background="{DynamicResource SurfaceTintBrush}"
+                                            CornerRadius="16"
+                                            Padding="14,11"
+                                            Height="136"
+                                            VerticalAlignment="Top">
+                                        <Grid>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="*" />
+                                            </Grid.RowDefinitions>
+                                            <TextBlock Text="{DynamicResource ProgressDetails}"
+                                                       Style="{StaticResource SectionLabelStyle}" />
+                                            <ScrollViewer Grid.Row="1"
+                                                          Margin="0,5,0,0"
+                                                          VerticalScrollBarVisibility="Auto"
+                                                          HorizontalScrollBarVisibility="Disabled">
+                                                <TextBlock x:Name="DetailText"
+                                                           Text="…"
+                                                           FontFamily="Cascadia Mono, Consolas"
+                                                           FontSize="10.5"
+                                                           Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                                           TextWrapping="Wrap"
+                                                           LineHeight="15"
+                                                           LineStackingStrategy="BlockLineHeight"
+                                                           ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}" />
+                                            </ScrollViewer>
+                                        </Grid>
+                                    </Border>
+
+                                    <TextBlock Grid.Row="1"
+                                               Text="{DynamicResource ProgressHint}"
+                                               FontSize="11"
+                                               Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center"
+                                               TextAlignment="Center"
+                                               TextWrapping="Wrap"
+                                               MaxWidth="420"
+                                               Margin="0,12,0,0" />
+                                </Grid>
+
+                                <Grid Grid.Row="5" Margin="0,12,0,0">
+                                    <TextBlock Text="{DynamicResource SetupFooter}"
+                                               FontSize="9.5"
+                                               Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                               VerticalAlignment="Center" />
+                                    <TextBlock Text="{DynamicResource ProgressFooterHint}"
+                                               FontSize="9.5"
+                                               Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                               HorizontalAlignment="Right"
+                                               VerticalAlignment="Center" />
+                                </Grid>
+                            </Grid>
+                        </Border>
+                    </Grid>
+
+                    <!-- Success -->
+                    <Grid x:Name="SuccessView" Visibility="Collapsed">
+                        <Border Style="{StaticResource CardStyle}" Padding="32">
+                            <StackPanel VerticalAlignment="Center"
+                                        HorizontalAlignment="Center"
+                                        MaxWidth="580">
+                                <Grid Width="98" Height="98" HorizontalAlignment="Center">
+                                    <Ellipse Fill="{DynamicResource SuccessContainerBrush}" />
+                                    <Ellipse Width="78"
+                                             Height="78"
+                                             Stroke="{DynamicResource SuccessBrush}"
+                                             StrokeThickness="1.5"
+                                             Opacity="0.45" />
+                                    <Path Data="M 6,12 L 11,17 L 20,7"
+                                          Stroke="{DynamicResource SuccessBrush}"
+                                          StrokeThickness="3.4"
+                                          StrokeStartLineCap="Round"
+                                          StrokeEndLineCap="Round"
+                                          StrokeLineJoin="Round"
+                                          Width="36"
+                                          Height="36"
+                                          Stretch="Uniform"
+                                          HorizontalAlignment="Center"
+                                          VerticalAlignment="Center" />
+                                </Grid>
+
+                                <TextBlock x:Name="SuccessTitle"
+                                           Text="{DynamicResource SuccessInstalledTitle}"
+                                           Style="{StaticResource HeadlineStyle}"
+                                           FontSize="26"
+                                           HorizontalAlignment="Center"
+                                           TextAlignment="Center"
+                                           Margin="0,18,0,0" />
+                                <TextBlock x:Name="SuccessSubtitle"
+                                           Text="{DynamicResource SuccessInstalledSubtitle}"
+                                           Style="{StaticResource BodyStyle}"
+                                           FontSize="13"
+                                           HorizontalAlignment="Center"
+                                           TextAlignment="Center"
+                                           Margin="0,7,0,0" />
+
+                                <Border Background="{DynamicResource SurfaceTintBrush}"
+                                        CornerRadius="16"
+                                        Padding="16,10"
+                                        Margin="0,16,0,0"
+                                        HorizontalAlignment="Center">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Path Data="M 2,3.5 L 5.5,3.5 L 7.2,5.4 L 13.5,5.4 L 13.5,12.5 L 2,12.5 Z"
+                                              Fill="{DynamicResource PrimaryBrush}"
+                                              Width="13"
+                                              Height="13"
+                                              Stretch="Uniform"
+                                              VerticalAlignment="Center" />
+                                        <TextBlock x:Name="SuccessPathText"
+                                                   Margin="9,0,0,0"
+                                                   FontSize="11"
+                                                   Foreground="{DynamicResource OnSurfaceVariantBrush}"
+                                                   VerticalAlignment="Center" />
+                                    </StackPanel>
+                                </Border>
+
+                                <TextBlock Text="{DynamicResource SuccessReadyNote}"
+                                           Style="{StaticResource CaptionStyle}"
+                                           HorizontalAlignment="Center"
+                                           TextAlignment="Center"
+                                           Margin="0,10,0,0" />
+
+                                <StackPanel Orientation="Horizontal"
+                                            HorizontalAlignment="Center"
+                                            Margin="0,24,0,0">
+                                    <Button Content="{DynamicResource FinishButton}"
+                                            Style="{StaticResource PrimaryButtonStyle}"
+                                            Width="188"
+                                            Click="Close_Click" />
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
+                    </Grid>
+
+                    <!-- Error -->
+                    <Grid x:Name="ErrorView" Visibility="Collapsed">
+                        <Border Style="{StaticResource ErrorCardStyle}" Padding="28,24">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="*" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+
+                                <Border Width="52"
+                                        Height="52"
+                                        CornerRadius="26"
+                                        Background="{DynamicResource ErrorAccentBrush}"
+                                        HorizontalAlignment="Left">
+                                    <TextBlock Text="!"
+                                               FontSize="25"
+                                               FontWeight="Bold"
+                                               Foreground="{DynamicResource OnErrorAccentBrush}"
+                                               HorizontalAlignment="Center"
+                                               VerticalAlignment="Center" />
+                                </Border>
+
+                                <TextBlock x:Name="ErrorTitle"
+                                           Grid.Row="1"
+                                           Text="{DynamicResource ErrorInstallTitle}"
+                                           Style="{StaticResource HeadlineStyle}"
+                                           FontSize="21"
+                                           Foreground="{DynamicResource OnErrorContainerBrush}"
+                                           Margin="0,14,0,0" />
+
+                                <ScrollViewer Grid.Row="2"
+                                              Margin="0,8,0,0"
+                                              VerticalScrollBarVisibility="Auto"
+                                              HorizontalScrollBarVisibility="Disabled">
+                                    <StackPanel>
+                                        <TextBlock x:Name="ErrorMessage"
+                                                   Text="{DynamicResource ErrorUnknown}"
+                                                   FontSize="12.5"
+                                                   Foreground="{DynamicResource ErrorTextBrush}"
+                                                   TextWrapping="Wrap"
+                                                   LineHeight="19"
+                                                   LineStackingStrategy="BlockLineHeight" />
+                                        <TextBlock x:Name="ErrorHint"
+                                                   Text="{DynamicResource HintGeneric}"
+                                                   FontSize="11.5"
+                                                   Foreground="{DynamicResource ErrorHintBrush}"
+                                                   TextWrapping="Wrap"
+                                                   LineHeight="17"
+                                                   LineStackingStrategy="BlockLineHeight"
+                                                   Margin="0,8,0,0" />
+                                    </StackPanel>
+                                </ScrollViewer>
+
+                                <Grid Grid.Row="3" Margin="0,14,0,0">
+                                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                                        <Button Content="{DynamicResource Close}"
+                                                Style="{StaticResource TextButtonStyle}"
+                                                Click="Close_Click" />
+                                        <Button Content="{DynamicResource ErrorOpenLog}"
+                                                Style="{StaticResource TextButtonStyle}"
+                                                Margin="4,0,0,0"
+                                                Click="OpenLog_Click" />
+                                    </StackPanel>
+                                    <Button Content="{DynamicResource Retry}"
+                                            Style="{StaticResource PrimaryButtonStyle}"
+                                            Width="160"
+                                            HorizontalAlignment="Right"
+                                            Click="Retry_Click" />
+                                </Grid>
+                            </Grid>
+                        </Border>
+                    </Grid>
+
+                </Grid>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
