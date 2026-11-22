@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="https://gitlab.com/kirillnk/localbypass/-/raw/main/LocalBypass.png?ref_type=heads" width="500" alt="Описание картинки">
+  <img src="https://gitlab.com/kirillnk/localbypass/-/raw/main/LocalBypass.png?ref_type=heads" width="800" alt="Описание картинки">
 </p>
+
 # LocalBypass
 
 Обход блокировок сайтов и Telegram на Android и компьютере (Windows) без root и без собственных серверов. Весь трафик идёт через ваше устройство.
