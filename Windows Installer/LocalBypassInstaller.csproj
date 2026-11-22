@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>LocalBypassSetup</AssemblyName>
+    <AssemblyTitle>LocalBypass Setup</AssemblyTitle>
+    <RootNamespace>LocalBypassInstaller</RootNamespace>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <Authors>LocalBypass</Authors>
+    <Company>LocalBypass</Company>
+    <Product>LocalBypass Setup</Product>
+    <Description>Установщик LocalBypass</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <DebugSymbols Condition="'$(Configuration)' == 'Release'">false</DebugSymbols>
+    <PublishSingleFile Condition="'$(PublishSingleFile)' == ''">false</PublishSingleFile>
+    <SelfContained Condition="'$(SelfContained)' == ''">false</SelfContained>
+    <AppSourceDirectory>$(MSBuildProjectDirectory)\app</AppSourceDirectory>
+    <AppArchivePath>$(MSBuildProjectDirectory)\obj\app.zip</AppArchivePath>
+    <AppArchiveLogicalName>LocalBypassInstaller.Resources.app.zip</AppArchiveLogicalName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- WPF SDK implicit usings omit System.IO and System.Net.Http; the installer uses both. -->
+    <Using Include="System.IO" />
+    <Using Include="System.Net.Http" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\icon.png" />
+    <None Remove="Assets\icon.png" />
+    <None Remove="Assets\icon.ico" />
+    <None Remove="app\**" />
+    <Content Remove="app\**" />
+    <EmbeddedResource Include="$(AppArchivePath)" LogicalName="$(AppArchiveLogicalName)" />
+    <AppSourceFile Include="$(AppSourceDirectory)\**\*" />
+  </ItemGroup>
+
+  <!-- app/ -> obj/app.zip, then embedded into the assembly before resources are generated. -->
+  <Target Name="PackApplicationArchive"
+          BeforeTargets="PrepareResources"
+          Inputs="@(AppSourceFile)"
+          Outputs="$(AppArchivePath)">
+    <MakeDir Directories="$(MSBuildProjectDirectory)\obj" />
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\tools\pack-app.ps1&quot; -Source &quot;$(AppSourceDirectory)&quot; -Destination &quot;$(AppArchivePath)&quot;" />
+  </Target>
+
+  <Target Name="VerifyApplicationArchive"
+          AfterTargets="PackApplicationArchive"
+          Condition="!Exists('$(AppArchivePath)')">
+    <Error Text="Не удалось создать встроенный архив приложения: $(AppArchivePath)" />
+  </Target>
+
+</Project>

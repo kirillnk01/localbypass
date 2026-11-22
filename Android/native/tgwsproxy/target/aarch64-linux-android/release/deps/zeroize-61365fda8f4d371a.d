@@ -1,0 +1,11 @@
+C:\lb\native\tgwsproxy\target\aarch64-linux-android\release\deps\zeroize-61365fda8f4d371a.d: C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\lib.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\aarch64.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\barrier.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\stack.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\../README.md
+
+C:\lb\native\tgwsproxy\target\aarch64-linux-android\release\deps\libzeroize-61365fda8f4d371a.rlib: C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\lib.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\aarch64.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\barrier.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\stack.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\../README.md
+
+C:\lb\native\tgwsproxy\target\aarch64-linux-android\release\deps\libzeroize-61365fda8f4d371a.rmeta: C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\lib.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\aarch64.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\barrier.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\stack.rs C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\../README.md
+
+C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\lib.rs:
+C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\aarch64.rs:
+C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\barrier.rs:
+C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\stack.rs:
+C:\Users\kirillnk\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\zeroize-1.9.0\src\../README.md:
