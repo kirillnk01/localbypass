@@ -1,6 +1,0 @@
-node_modules/
-dist/
-*.log
-bin/ciadpi
-bin/ciadpi.exe
-resources/tg-ws-proxy/proxy/
