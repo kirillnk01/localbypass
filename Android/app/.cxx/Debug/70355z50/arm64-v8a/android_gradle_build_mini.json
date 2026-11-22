@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\dev\\Android\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\kirillnk\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\dev\\Android\\app\\.cxx\\Debug\\70355z50\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\kirillnk\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\dev\\Android\\app\\.cxx\\Debug\\70355z50\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "byedpi::@6890427a1f51a3e7e1df": {
+      "artifactName": "byedpi",
+      "abi": "arm64-v8a",
+      "output": "C:\\dev\\Android\\app\\build\\intermediates\\cxx\\Debug\\70355z50\\obj\\arm64-v8a\\libbyedpi.so",
+      "runtimeFiles": []
+    }
+  }
+}
