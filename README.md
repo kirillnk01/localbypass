@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://gitlab.com/kirillnk/localbypass/-/raw/main/LocalBypass.png?ref_type=heads" width="800" alt="Описание картинки">
+  <img src="https://gitlab.com/kirillnk/localbypass/-/raw/main/LocalBypass.png" width="800" alt="Обновление">
 </p>
 
 # LocalBypass
