@@ -1,0 +1,3 @@
+C:/Users/kirillnk/Desktop/localbypass-main/Android/app/.cxx/RelWithDebInfo/4a6o4q2d/armeabi-v7a/CMakeFiles/byedpi.dir
+C:/Users/kirillnk/Desktop/localbypass-main/Android/app/.cxx/RelWithDebInfo/4a6o4q2d/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/kirillnk/Desktop/localbypass-main/Android/app/.cxx/RelWithDebInfo/4a6o4q2d/armeabi-v7a/CMakeFiles/rebuild_cache.dir

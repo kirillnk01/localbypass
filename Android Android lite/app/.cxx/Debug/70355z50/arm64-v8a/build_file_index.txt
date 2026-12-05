@@ -1,0 +1,1 @@
+C:\Users\kirillnk\Desktop\localbypass-main\Android\app\src\main\cpp\CMakeLists.txt
