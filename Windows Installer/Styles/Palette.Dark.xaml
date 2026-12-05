@@ -1,0 +1,62 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Material You (Material 3) dark palette -->
+    <SolidColorBrush x:Key="PrimaryBrush" Color="#D0BCFF" />
+    <SolidColorBrush x:Key="OnPrimaryBrush" Color="#381E72" />
+    <SolidColorBrush x:Key="PrimaryContainerBrush" Color="#4F378B" />
+    <SolidColorBrush x:Key="OnPrimaryContainerBrush" Color="#EADDFF" />
+    <SolidColorBrush x:Key="SecondaryBrush" Color="#CCC2DC" />
+    <SolidColorBrush x:Key="SecondaryContainerBrush" Color="#4A4458" />
+    <SolidColorBrush x:Key="OnSecondaryContainerBrush" Color="#E8DEF8" />
+    <SolidColorBrush x:Key="TertiaryBrush" Color="#EFB8C8" />
+    <SolidColorBrush x:Key="TertiaryContainerBrush" Color="#633B48" />
+    <SolidColorBrush x:Key="OnTertiaryContainerBrush" Color="#FFD8E4" />
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#1C1B1F" />
+    <SolidColorBrush x:Key="SurfaceTintBrush" Color="#2B2930" />
+    <SolidColorBrush x:Key="OnSurfaceBrush" Color="#E6E1E5" />
+    <SolidColorBrush x:Key="OnSurfaceVariantBrush" Color="#CAC4D0" />
+    <SolidColorBrush x:Key="OutlineBrush" Color="#938F99" />
+    <SolidColorBrush x:Key="OutlineVariantBrush" Color="#49454F" />
+    <SolidColorBrush x:Key="ErrorBrush" Color="#F2B8B5" />
+    <SolidColorBrush x:Key="ErrorContainerBrush" Color="#3B2523" />
+    <SolidColorBrush x:Key="OnErrorContainerBrush" Color="#F9DEDC" />
+    <SolidColorBrush x:Key="ErrorAccentBrush" Color="#F2B8B5" />
+    <SolidColorBrush x:Key="OnErrorAccentBrush" Color="#601410" />
+    <SolidColorBrush x:Key="ErrorTextBrush" Color="#F9DEDC" />
+    <SolidColorBrush x:Key="ErrorHintBrush" Color="#F2B8B5" />
+    <SolidColorBrush x:Key="SuccessBrush" Color="#8CD99A" />
+    <SolidColorBrush x:Key="SuccessContainerBrush" Color="#1E3524" />
+    <SolidColorBrush x:Key="OnSuccessContainerBrush" Color="#C8F0CE" />
+
+    <SolidColorBrush x:Key="CardBorderBrush" Color="#49454F" />
+    <SolidColorBrush x:Key="WindowBorderBrush" Color="#49454F" />
+    <SolidColorBrush x:Key="PrimaryStateLayerBrush" Color="#381E72" />
+    <SolidColorBrush x:Key="TonalStateLayerBrush" Color="#D0BCFF" />
+    <SolidColorBrush x:Key="ButtonDisabledBrush" Color="#49454F" />
+    <SolidColorBrush x:Key="ButtonDisabledTextBrush" Color="#938F99" />
+    <SolidColorBrush x:Key="WindowHoverBrush" Color="#D0BCFF" />
+    <SolidColorBrush x:Key="CloseHoverBrush" Color="#F2B8B5" />
+    <SolidColorBrush x:Key="ToolTipBackgroundBrush" Color="#E6E1E5" />
+    <SolidColorBrush x:Key="ToolTipForegroundBrush" Color="#1C1B1F" />
+
+    <Color x:Key="WindowShadowColor">#000000</Color>
+
+    <LinearGradientBrush x:Key="WindowBackgroundBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#1C1B1F" Offset="0" />
+        <GradientStop Color="#221F28" Offset="0.45" />
+        <GradientStop Color="#2E2A36" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="HeroGradientBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#3B2B63" Offset="0" />
+        <GradientStop Color="#2B2930" Offset="1" />
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="ProgressGradientBrush" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#D0BCFF" Offset="0" />
+        <GradientStop Color="#B69DF8" Offset="0.55" />
+        <GradientStop Color="#EFB8C8" Offset="1" />
+    </LinearGradientBrush>
+
+</ResourceDictionary>
